@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/styles.css">
+  <title>MatSarang</title>
+</head>
+
+<body>
+
+  <div class="row">
+    <div class="col-md-2 bg-warning d-none d-sm-block">
+    </div>
+    <div class="col-md-8 bg-info text-center">
+      <h1 class="text-center">MatSarang</h1>
+      <h2 class="text-center">Productos Coreanos</h2>
+      <img src="img/logo1.png" alt="logo1" width="100" height="100">
+    </div>
+    <div class="col-md-2 bg-warning d-none d-sm-block">
+    </div>
+    <!-- Inicio menu-->
+    <div class="container" id="principal">
+      <nav class="navbar navbar-expand-lg bg" style="background-color: #ff00ff;" data-bs-theme="light">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="index.html">Inicio</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="nuevo.html">Lo mas nuevo</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="informacion.html">Información</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+                  Productos
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Bebidas <img src="img/soju.gif" alt="snack2" width="40"
+                        height="40"></a></li>
+                  <li>
+                    <hr class="dropdown-divider">
+                  </li>
+                  <li><a class="dropdown-item" href="#">Pastas <img src="img/ramen.gif" alt="snack3" width="40"
+                        height="40"></a></li>
+                  <li>
+                    <hr class="dropdown-divider">
+                  </li>
+                  <li><a class="dropdown-item" href="#">Snacks <img src="img/galletas.gif" alt="snack4" width="40"
+                        height="40"></a></li>
+                  <li>
+                    <hr class="dropdown-divider">
+                  </li>
+                  <li><a class="dropdown-item" href="#">Dulces <img src="img/dalgona.gif" alt="snack5" width="40"
+                        height="40"></a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="formulario.html">Iniciar sesión</a>
+              </li>
+              <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                <button class="btn btn-outline-success" type="submit">Search</button>
+              </form>
+          </div>
+        </div>
+      </nav>
+      <!-- Fin menu -->
+
+      <!-- Inicia card-->
+    </div>
+
+    <div class="container mt-5" id="tarjetas">
+      <div class="row">
+
+        <div class="col-md-4 text-center">
+          <div class="card" style="width: 18rem;">
+            <img src="img/sopas.webp" class="card-img-top" alt="image1">
+            <div class="card-body">
+              <h5 class="card-title">Buldak Ramen - ¡El Reto Picante Coreano!</h5>
+              <p class="card-text">Lleva a casa los famosos fideos Buldak de Samyang en todos sus niveles de picante y
+                sabores únicos: Original, 2x Spicy, Queso, Habanero-Lima y más.</p>
+                <p>¡Ideal para una comida rápida, sabrosa y muy emocionante!</p>
+              <a href="#" class="btn btn-danger">Agregar al carrito</a>
+            </div>
+          </div>
+
+        </div>
+        <div class="col-md-4 text-center">
+          <div class="card" style="width: 18rem;">
+            <img src="img/bebidas_productos.webp" class="card-img-top" alt="image2">
+            <div class="card-body">
+              <h5 class="card-title">¡Refréscate con Sabor!</h5>
+              <p class="card-text">No te pierdas nuestra selección de bebidas asiáticas más populares! Desde el
+                efervescente encanto de la Chupa Chups Sparkling Strawberry y la energía frutal de Mogu Mogu hasta el
+                sabor lácteo y refrescante de Lotte Milkis, y mucho más.</p>
+              <a href="#" class="btn btn-danger">Agregar al carrito</a>
+            </div>
+          </div>
+
+        </div>
+        <div class="col-md-4 text-center">
+          <div class="card" style="width: 18rem;">
+            <img src="img/poccky.png" class="card-img-top" alt="image3">
+            <div class="card-body">
+              <h5 class="card-title">¡El snack dulce y crujiente que no puede faltar!</h5>
+              <p class="card-text">Elige tu favorito entre todos los sabores: Chocolate, Fresa, Matcha (Té Verde),
+                Durazno y más. Perfectos para compartir o disfrutar en un momento dulce.</p>
+              <p>No te quedes sin el tuyo!!</p>
+              <a href="#" class="btn btn-danger">Agregar al carrito</a>
+            </div>
+          </div>
+
+          <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+</body>
+
+</html>
